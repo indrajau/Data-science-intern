@@ -1,0 +1,5 @@
+This project analyzes how market sentiment (Fear vs Greed) influences trader behavior and performance on the Hyperliquid platform. By combining Bitcoin Fear & Greed Index data with historical trading activity, the study uncovers patterns in profitability, trading frequency, position bias, and risk-taking behavior across different market conditions.
+
+The analysis includes data cleaning, time alignment, and feature engineering to derive key metrics such as daily PnL, trade volume, average trade size, and long/short ratios. Results show that trader activity increases significantly during Fear periods, while per-trade profitability tends to be higher during Greed periods, highlighting the impact of sentiment on decision-making.
+
+Based on these insights, the project proposes actionable trading strategies, such as adjusting leverage and trading frequency according to market sentiment. The repository also includes visualizations and an optional machine learning model to predict trader profitability based on behavioral and sentiment features.
